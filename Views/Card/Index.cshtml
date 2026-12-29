@@ -1,0 +1,231 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+
+    <title>Christmas Greeting Card</title>
+
+    <link rel="stylesheet"
+          href="~/css/christmas.css"
+          asp-append-version="true" />
+</head>
+
+<body>
+
+    <!-- HIỆU ỨNG TUYẾT -->
+    <div id="snow"></div>
+
+    <!-- MÀN HÌNH CHÀO MỪNG -->
+    <section id="welcomeScreen" class="screen active">
+
+        <div class="welcome-content">
+
+            <!-- CÂY THÔNG NOEL -->
+            <div class="tree-container">
+
+                <div class="tree-star">★</div>
+
+                <div class="tree tree-top"></div>
+                <div class="tree tree-middle"></div>
+                <div class="tree tree-bottom"></div>
+
+                <div class="tree-trunk"></div>
+
+                <!-- Đèn cây thông -->
+                <div class="tree-lights">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <!-- Dây kim tuyến -->
+                <div class="garland garland-one"></div>
+                <div class="garland garland-two"></div>
+                <div class="garland garland-three"></div>
+
+                <!-- Quả châu -->
+                <div class="ornaments">
+                    <span class="ornament red"></span>
+                    <span class="ornament gold"></span>
+                    <span class="ornament blue"></span>
+                    <span class="ornament pink"></span>
+                    <span class="ornament red"></span>
+                    <span class="ornament gold"></span>
+                </div>
+
+            </div>
+
+            <!-- HỘP QUÀ -->
+            <div class="gift">
+                <div class="gift-box"></div>
+                <div class="gift-lid"></div>
+                <div class="gift-ribbon"></div>
+                <div class="gift-bow"></div>
+            </div>
+
+            <h1 class="welcome-title">
+                Merry Christmas
+            </h1>
+
+            <p class="welcome-subtitle">
+                Một món quà nhỏ dành cho Phương
+            </p>
+
+            <button id="openCard" class="open-button">
+                <span>🎁</span>
+                Mở thiệp
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- MÀN HÌNH CHUYỂN CẢNH -->
+    <section id="transitionScreen" class="screen">
+
+        <div class="transition-content">
+
+            <p class="transition-text">
+                Bạn có một lá thư...
+            </p>
+
+            <div id="envelope" class="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="envelope-letter"></div>
+
+                <div class="envelope-front"></div>
+
+                <div class="envelope-flap"></div>
+
+                <div class="envelope-heart">
+                    ♥
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MÀN HÌNH LÁ THƯ -->
+    <section id="letterScreen" class="screen">
+
+        <!-- BỐN NHÂN VẬT MEME -->
+        <div class="cat-decorations">
+
+            <!-- Mèo Oiia xoay vòng -->
+            <div class="cat-wrapper cat-left">
+                <img src="~/images/cats/oiia-cat.png"
+                     class="cat-sticker cat-image-oiia"
+                     alt="Oiia spinning cat" />
+            </div>
+
+            <!-- Chó nhe răng cười -->
+            <div class="cat-wrapper cat-right">
+                <img src="~/images/cats/smiling-dog.png"
+                     class="cat-sticker cat-image-dog"
+                     alt="Smiling dog showing teeth" />
+            </div>
+
+            <!-- Mèo mặt sốc -->
+            <div class="cat-wrapper cat-bottom-left">
+                <img src="~/images/cats/shocked-cat.png"
+                     class="cat-sticker cat-image-shocked"
+                     alt="Shocked cat meme" />
+            </div>
+
+            <!-- Mèo cầm bông hoa -->
+            <div class="cat-wrapper cat-bottom-right">
+                <img src="~/images/cats/flower-cat.png"
+                     class="cat-sticker cat-image-flower"
+                     alt="Cat holding a flower" />
+            </div>
+
+        </div>
+
+        <!-- NỘI DUNG LÁ THƯ -->
+        <div id="letter" class="letter">
+
+            <div class="letter-decoration">
+                ✦ ❄ ✦
+            </div>
+
+            <h2 class="letter-heading">
+                Merry Christmas!
+            </h2>
+
+            <div class="letter-divider"></div>
+
+            <p class="letter-content">
+                Hellu Phương :3
+            </p>
+
+            <p class="letter-content">
+                Tui cứ tưởng là tui hong có cơ hội để gửi
+                món quà này cho Phương nữa luôn á.
+                Nhưng mà cuối cùng tui vẫn làm được rồi hehe.
+                Tui hi vọng Phương sẽ thích nó nha!
+            </p>
+
+            <p class="letter-content">
+                Tui hong chuyên về mảng làm web lắm nên
+                có thể trang web này hơi xấu một chút &#64;_&#64;
+                Nhưng mà tui đã cố gắng làm nó thật chỉn
+                chu nhất có thể, mong là Phương sẽ cảm
+                nhận được chút xíu tâm huyết của tui trong đó.
+            </p>
+
+            <p class="letter-content">
+                Thật ra, tui hi vọng tụi mình không chỉ
+                có dịp đi chơi cùng nhau vào mỗi dịp Noel,
+                mà còn có thể gặp nhau vào những dịp khác nữa.
+            </p>
+
+            <p class="letter-content">
+                Và nếu được, tui muốn mỗi dịp lễ đều có thể
+                tự tay làm một tấm thiệp, chuẩn bị một món
+                quà nho nhỏ dành cho Phương.
+            </p>
+
+            <p class="letter-content">
+                Không phải vì tui mong nhận lại điều gì đâu,
+                mà đơn giản là tui muốn có thêm những dịp
+                để nhìn thấy Phương cười thôi :3
+            </p>
+
+            <p class="letter-signature">
+                Merry Christmas, Phương! ❤️
+            </p>
+
+            <div class="letter-footer">
+                Made with love ❄
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- JAVASCRIPT -->
+    <script src="~/js/christmas.js"
+            asp-append-version="true"></script>
+
+</body>
+</html>
